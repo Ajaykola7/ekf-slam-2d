@@ -146,7 +146,7 @@ def plot(seed: int, path: str) -> None:
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.07), ncol=2, frameon=False)
     fig.tight_layout()
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    fig.savefig(path, dpi=130)
+    fig.savefig(path, dpi=130, metadata={"Software": None})
     plt.close(fig)
 
 
